@@ -1,0 +1,54 @@
+{
+  "note": "Wikipedia 只有區段合計，沒有單場數字。只加總有公開的區段，其餘場次未公開。",
+  "segments": [
+    {
+      "tour": "FLAME RISES",
+      "label": "Seoul 2 場",
+      "shows": 2,
+      "count": 10500,
+      "source": "https://en.wikipedia.org/wiki/Flame_Rises_Tour"
+    },
+    {
+      "tour": "FLAME RISES",
+      "label": "日本 6 場（名古屋、東京、大阪）",
+      "shows": 6,
+      "count": 60000,
+      "source": "https://en.wikipedia.org/wiki/Flame_Rises_Tour"
+    },
+    {
+      "tour": "EASY CRAZY HOT",
+      "label": "日本 9 場（名古屋、大阪、北九州、埼玉）",
+      "shows": 9,
+      "count": 110000,
+      "source": "https://en.wikipedia.org/wiki/Easy_Crazy_Hot_Tour"
+    },
+    {
+      "tour": "EASY CRAZY HOT",
+      "label": "Taipei 2 場",
+      "shows": 2,
+      "count": 18000,
+      "source": "https://en.wikipedia.org/wiki/Easy_Crazy_Hot_Tour"
+    },
+    {
+      "tour": "EASY CRAZY HOT",
+      "label": "Singapore 1 場",
+      "shows": 1,
+      "count": 7500,
+      "source": "https://en.wikipedia.org/wiki/Easy_Crazy_Hot_Tour"
+    },
+    {
+      "tour": "EASY CRAZY HOT",
+      "label": "San Francisco 1 場",
+      "shows": 1,
+      "count": 8500,
+      "source": "https://en.wikipedia.org/wiki/Easy_Crazy_Hot_Tour"
+    },
+    {
+      "tour": "EASY CRAZY HOT",
+      "label": "Tokyo Dome 2 場",
+      "shows": 2,
+      "count": 80000,
+      "source": "https://en.wikipedia.org/wiki/Easy_Crazy_Hot_Tour"
+    }
+  ]
+}

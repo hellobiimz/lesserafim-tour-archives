@@ -1,0 +1,74 @@
+{
+  "_note": "專輯封面：有 file 就用 public/covers/<file>（Bob 給的原圖在 assets/covers/，網站用轉好的 .webp，寬 400px），沒有或載入失敗就用 Apple Music 官方圖（url）。2026-12-01",
+  "FEARLESS": {
+    "file": "FEARLESS.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/5f/12/775f1245-eb8e-994a-19c8-2137a0374f92/22UMGIM45949.rgb.jpg/600x600bb.jpg"
+  },
+  "ANTIFRAGILE": {
+    "file": "ANTIFRAGILE.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/c9/7d/71c97dc9-b279-c3df-6369-d04d9ec1529c/22UM1IM18218.rgb.jpg/600x600bb.jpg"
+  },
+  "FEARLESS (Japanese single)": {
+    "file": "FEARLESS (Japanese single).webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/0d/a5/330da5c4-86ad-7817-e2e2-55d152ed2221/22UM1IM40268.rgb.jpg/600x600bb.jpg"
+  },
+  "UNFORGIVEN": {
+    "file": "UNFORGIVEN.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/50/28/425028e8-d8da-5298-4f1e-74d6240ff94b/23UMGIM43940.rgb.jpg/600x600bb.jpg"
+  },
+  "Bastions OST": {
+    "file": "Bastions OST.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/01/93/63/01936311-3fa0-63bc-76d3-9e62dfd00876/cover_KM0017699_1.jpg/600x600bb.jpg"
+  },
+  "UNFORGIVEN (Japanese single)": {
+    "file": "UNFORGIVEN (Japanese single).webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/bf/e9/97bfe9b1-6d1c-2ad3-c01a-09945fef773e/23UMGIM84426.rgb.jpg/600x600bb.jpg"
+  },
+  "Perfect Night": {
+    "file": "Perfect Night.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/27/3a/da273ad3-72c6-92e2-e4c6-c7f7a62d76f4/23UM1IM27721.rgb.jpg/600x600bb.jpg"
+  },
+  "Sexy Tanaka-san OST": {
+    "file": "Sexy Tanaka-san OST.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/59/c3/4f/59c34f53-ab0c-6b70-40fd-957755b61a08/23UM1IM27722.rgb.jpg/600x600bb.jpg"
+  },
+  "EASY": {
+    "file": "EASY.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/f9/41/bff9411e-9f42-5b72-d2f4-5aba0a5e3a4b/24UMGIM12827.rgb.jpg/600x600bb.jpg"
+  },
+  "CRAZY": {
+    "file": "CRAZY.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/d8/c7/21d8c7bc-bb08-a45c-d980-346ffc22d546/24UMGIM89953.rgb.jpg/600x600bb.jpg"
+  },
+  "CRAZY (Japanese single)": {
+    "file": "CRAZY (Japanese single).webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/e5/99/d0e59946-9744-c8da-ca3b-efb704bedb18/24UM1IM22005.rgb.jpg/600x600bb.jpg"
+  },
+  "HOT": {
+    "file": "HOT.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/27/4c/a2274cd8-8ca4-5fea-32b1-5495347eaf9e/25UMGIM41823.rgb.jpg/600x600bb.jpg"
+  },
+  "DIFFERENT (Japanese single)": {
+    "file": "DIFFERENT.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/db/17/f9db17b8-3db8-a903-4dbe-e02d0a78f901/25UMGIM74324.rgb.jpg/600x600bb.jpg"
+  },
+  "The Noise (with YOASOBI)": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/5d/98/8e5d9852-546d-1d02-aa9f-e47ca359f5a6/25UM1IM49064.rgb.jpg/600x600bb.jpg"
+  },
+  "SPAGHETTI": {
+    "file": "SPAGHETTI.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/f5/c2/8ef5c20e-b347-191b-72d1-e63179eb17ea/198704777028_Cover.jpg/600x600bb.jpg"
+  },
+  "PUREFLOW pt.1": {
+    "file": "'PUREFLOW', Pt. 1.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/4f/2c/db4f2c45-0a0e-c5f3-8a98-31d15873aeec/26UMGIM65750.rgb.jpg/600x600bb.jpg"
+  },
+  "Iconic by Mistake (with ILLIT, KATSEYE)": {
+    "file": "ICONIC BY MISTAKE.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/45/f3/6b45f369-a725-9ec1-893a-802a419975fa/26UMGIM74079.rgb.jpg/600x600bb.jpg"
+  },
+  "Made My Night": {
+    "file": "Made My Night.webp",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/5b/ec/d15becc1-10a6-1695-30eb-07ad42a0f30f/26UM1IM08260.rgb.jpg/600x600bb.jpg"
+  }
+}
