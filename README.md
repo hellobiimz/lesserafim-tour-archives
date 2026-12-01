@@ -30,6 +30,6 @@ python3 scripts/compute_song_stats.py   # 改過 db.json 後重算歌曲統計
 ```
 
 ## 上線
-- 正式網站：https://izbooo.github.io/lesserafim-tour-archives/
-- 程式庫：https://github.com/izbooo/lesserafim-tour-archives
+- 正式網站：https://hellobiimz.github.io/lesserafim-tour-archives/
+- 程式庫：https://github.com/hellobiimz/lesserafim-tour-archives
 - 更新方式：改完在 GitHub Desktop 按 Commit to main → Push origin，`.github/workflows/deploy.yml` 會自動 build 並更新 GitHub Pages（約 1～2 分鐘）
