@@ -7,6 +7,11 @@ import videos from './data/videos.json';
 import merch from './data/merch.json';
 
 // 每首歌的資料：專輯、發行日、首唱、所有巡演累計場次（全部演出，跟 So far 同一套算法）
+// Umami 點擊事件：在 Umami 後台的 Events 看。Umami 沒載入（本機預覽、被擋廣告）時什麼都不做
+function track(name, data) {
+  try { window.umami?.track(name, data); } catch { /* 統計失敗不影響網站 */ }
+}
+
 const SONG = new Map(songStats.all.map((r) => [r.song, r]));
 
 // 每個巡演的代表色（取自海報）
@@ -115,6 +120,7 @@ export function mountPosterDetails() {
   const reveal = [...dialog.querySelectorAll('[data-reveal]'), $('.tour-sheet-close')];
   const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   let source, restore, trigger, running = [], closing = false;
+  let currentTour = ''; // 給點擊事件標記是哪個巡演
 
   // 點歌名展開：專輯封面、專輯、發行日、首唱、累計場次。一次只展開一首。
   function songItem(song, details, changed) {
@@ -156,7 +162,10 @@ export function mountPosterDetails() {
         else img.remove();
       });
     }
-    li.querySelector('button').addEventListener('click', () => toggleSong(li));
+    li.querySelector('button').addEventListener('click', () => {
+      if (!li.classList.contains('is-open')) track('Open song', { song, tour: currentTour });
+      toggleSong(li);
+    });
     return li;
   }
 
@@ -211,6 +220,7 @@ export function mountPosterDetails() {
       // HYBE 的影片不讓其他網站內嵌播放，點了直接開 YouTube 新分頁（Bob 2026-12-01 選 B）
       const link = li.querySelector('a');
       link.href = `https://www.youtube.com/watch?v=${v.id}`;
+      link.addEventListener('click', () => track('Open video', { tour: v.tour, song: v.song, type: v.type }));
       link.setAttribute('aria-label', `${v.song} ${v.type}${v.note ? ` ${v.note}` : ''}, ${v.city} (opens YouTube)`);
       return li;
     }));
@@ -228,7 +238,10 @@ export function mountPosterDetails() {
           <span class="txt"><b></b><span class="meta"></span><span class="go">View</span></span>
         </a>`;
       const a = li.querySelector('a');
-      if (m.url) a.href = m.url; else a.removeAttribute('target');
+      if (m.url) {
+        a.href = m.url;
+        a.addEventListener('click', () => track('Open merch', { tour: m.tour, item: m.name }));
+      } else a.removeAttribute('target');
       li.querySelector('img').src = m.image?.startsWith('http') ? m.image : `${import.meta.env.BASE_URL}merch/${encodeURIComponent(m.image || '')}`;
       li.querySelector('img').alt = m.name;
       // 浮層已經寫了巡演名，品名拿掉「2023 LE SSERAFIM TOUR 'FLAME RISES'」這段前綴，只留差異（例如 IN JAPAN 初回限定盤Blu-ray）
@@ -364,12 +377,18 @@ export function mountPosterDetails() {
   $('.tour-sheet-close').addEventListener('click', dismiss);
   // 分頁：點選或左右鍵切換
   const tabList = $('.tour-sheet-tabs');
-  tabList.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) selectTab(b.dataset.tab); });
+  tabList.addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    if (b.getAttribute('aria-selected') !== 'true') track('Switch tab', { tab: b.dataset.tab, tour: currentTour });
+    selectTab(b.dataset.tab);
+  });
   tabList.addEventListener('keydown', (e) => {
     if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
     const shown = [...tabList.querySelectorAll('button:not([hidden])')];
     const i = shown.indexOf(document.activeElement);
     const next = shown[(i + (e.key === 'ArrowRight' ? 1 : shown.length - 1)) % shown.length];
+    track('Switch tab', { tab: next.dataset.tab, tour: currentTour });
     selectTab(next.dataset.tab); next.focus();
   });
   $('.tour-sheet-run-toggle').addEventListener('click', () => setShowsOpen(!$('.tour-sheet-run').classList.contains('is-open')));
@@ -384,6 +403,8 @@ export function mountPosterDetails() {
     // rect：海報在輪播上的螢幕位置 { left, top, width, height, angle }
     show({ id, tour }, rect, opener, onClose) {
       source = rect; trigger = opener; restore = onClose;
+      currentTour = tour.name;
+      track('Open tour', { tour: tour.name });
       const details = tourDetails(tour.name);
       dialog.style.setProperty('--tour', TOUR_COLOR[tour.name] || '#7ba6de');
       dialog.classList.toggle('is-landscape', !!POSTER_RATIO[id]);
